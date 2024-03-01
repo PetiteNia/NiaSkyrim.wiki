@@ -1,2 +1,3 @@
-Welcome to the NiiaSkyrim wiki!1
+Welcome to the NiiaSkyrim wiki!
+
 [LienTest](https://github.com/PetiteNia/NiaSkyrim/wiki/Link-Test)
