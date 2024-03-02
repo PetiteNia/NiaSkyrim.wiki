@@ -1,37 +1,38 @@
 # List of requierements
 
 ## Unofficial Skyrim Special Edition Patch USSEP
- for skyrim 1.6.640 : v 4.2.9a
- for Skyrim 1.6.1130+ : v 4.3.0a
+for skyrim 1.6.640 : v 4.2.9a  
+for Skyrim 1.6.1130+ : v 4.3.0a
 
-###   Adress Library 
+##   Adress Library 
 
 Install the « All in one – 32[...]44 » archived with your mod manager(Mo2). Open the mod folden with your explorer. Go to SKSE>Plugins. Delete all the binaries except the one corrensponding to your version(1.5.97 for latest SE Build). 
 
-#### Powerofthree’s Tweaks
+## Powerofthree’s Tweaks
 
-Install as a regular Mod. Then You can configure options in Powerofthree’s Tweaks’s Folder. Navigate through SKSE>Plugins and look for « po3_Tweaks.ini » file. If you can’t see this file, you must launch the game and it will be generated automatically. The generated file will appear in MO2 overwrite’s folder. Move its content to  Powerofthree’s Tweaks’s Folder. Then, modify the following text lines :
-Dynamic Snow Material = true
-Disable Water Ripples On Hover = true
-No Attack Messages = 3
-Grabbing Is Stealing = true
+Install as a regular Mod. Then You can configure options in Powerofthree’s Tweaks’s Folder. Navigate through SKSE>Plugins and look for « po3_Tweaks.ini » file. If you can’t see this file, you must launch the game and it will be generated automatically. The generated file will appear in MO2 overwrite’s folder. Move its content to  Powerofthree’s Tweaks’s Folder. Then, modify the following text lines :  
 
-##### SSE Engine Fixes 
--Part 1 : Regular mod 
+Dynamic Snow Material = true  
+Disable Water Ripples On Hover = true  
+No Attack Messages = 3  
+Grabbing Is Stealing = true  
+
+## SSE Engine Fixes 
+-Part 1 : Regular mod  
 -Part 2 : copy content into Skyrim SE folder
 
-EngineFixes.toml : 
-DisableChargenPrecache = false    (If you have installed racemenu)
-RegularQuicksaves = true
-MemoryManager = true     ( or true : reduce screen loading time but decrease fps)
-SaveGameMaxSize = true
-SleepWaitTime = true 
+EngineFixes.toml :   
+DisableChargenPrecache = false    (If you have installed racemenu)  
+RegularQuicksaves = true  
+MemoryManager = true     ( or true : reduce screen loading time but decrease fps)  
+SaveGameMaxSize = true  
+SleepWaitTime = true   
 
-# SSE Fixes 
+## SSE Fixes 
 
-FPSFixPlugin.ini :
+FPSFixPlugin.ini :  
 
-ReplaceMutex=1
-ReplaceFormMap=0
-FixSlowTerrain=0
+ReplaceMutex=1  
+ReplaceFormMap=0  
+FixSlowTerrain=0  
 
