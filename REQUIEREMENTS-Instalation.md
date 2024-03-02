@@ -46,4 +46,6 @@ My code (8 cores) :
 Open PriorityMod.toml  
 affinity = 0x00000000000000F5  
 
-Launch the game. If there is any stutering or other issues, revert back affinity to 0.
+Launch the game. If there is any stutering or other issues, revert back affinity to 0.  
+
+## Nemesis
