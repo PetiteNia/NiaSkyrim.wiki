@@ -16,3 +16,13 @@ Disable Water Ripples On Hover = true
 No Attack Messages = 3
 Grabbing Is Stealing = true
 
+##### SSE Engine Fixes 
+-Part 1 : Regular mod 
+-Part 2 : copy content into Skyrim SE folder
+
+EngineFixes.toml : 
+DisableChargenPrecache = false    (If you have installed racemenu)
+RegularQuicksaves = true
+MemoryManager = true     ( or true : reduce screen loading time but decrease fps)
+SaveGameMaxSize = true
+
