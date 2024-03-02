@@ -49,3 +49,8 @@ affinity = 0x00000000000000F5
 Launch the game. If there is any stutering or other issues, revert back affinity to 0.  
 
 ## Nemesis
+
+Patch to select :  
+-True Directionnal Movement - 360 Horse Archery  
+-True Directionnal Movement - Procedural Leaning  
+-True Directionnal Movement - Headtracking
