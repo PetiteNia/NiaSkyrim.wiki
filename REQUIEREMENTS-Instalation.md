@@ -25,4 +25,5 @@ DisableChargenPrecache = false    (If you have installed racemenu)
 RegularQuicksaves = true
 MemoryManager = true     ( or true : reduce screen loading time but decrease fps)
 SaveGameMaxSize = true
+SleepWaitTime = true 
 
