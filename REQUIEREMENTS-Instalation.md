@@ -36,3 +36,13 @@ ReplaceMutex=1
 ReplaceFormMap=0  
 FixSlowTerrain=0  
 
+## Skyrim Priority SE AE
+
+Calculate your CPU affinity using the following website : https://bitsum.com/tools/cpu-affinity-calculator/  
+Select the number of cores in your processor starting from 0. Then uncheck CPU 1 and CPU 3. Copy the code.  
+My code (8 cores) :  
+0x00000000000000F5  
+
+Open PriorityMod.toml  
+affinity = 0x00000000000000F5
+
