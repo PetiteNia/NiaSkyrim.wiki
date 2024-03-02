@@ -27,3 +27,11 @@ MemoryManager = true     ( or true : reduce screen loading time but decrease fp
 SaveGameMaxSize = true
 SleepWaitTime = true 
 
+# SSE Fixes 
+
+FPSFixPlugin.ini :
+
+ReplaceMutex=1
+ReplaceFormMap=0
+FixSlowTerrain=0
+
