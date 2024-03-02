@@ -44,5 +44,6 @@ My code (8 cores) :
 0x00000000000000F5  
 
 Open PriorityMod.toml  
-affinity = 0x00000000000000F5
+affinity = 0x00000000000000F5  
 
+Launch the game. If there is any stutering or other issues, revert back affinity to 0.
