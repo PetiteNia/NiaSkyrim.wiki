@@ -1,1 +1,0 @@
-Next page : [UI : Installation](https://github.com/PetiteNia/NiaSkyrim/wiki/UI-:-Installation)
