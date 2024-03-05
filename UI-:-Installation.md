@@ -28,3 +28,44 @@ bLockCrosshair=0
 fCrosshairPosX=625  
 fCrosshairPosY=  
 fCompass=0  
+
+## Skyrim Souls RE  
+SkyrimSoulsRE.ini  
+  
+bConsole = false  
+bFavoritesMenu = false  
+bJournalMenu = false  
+bLevelUpMenu = false  
+bMapMenu = false  
+bModManagerMenu = false  
+bStatsMenu = false  
+  
+bEnableToggleRun = true  
+  
+fSlowMotionMultiplier = 1.000000  
+  
+[COMBAT_ALERT_OVERLAY]  
+bShowCAO_BarterMenu = false  
+bShowCAO_BookMenu = false  
+bShowCAO_DialogueMenu = false  
+bShowCAO_ContainerMenu = false  
+bShowCAO_FavoritesMenu = false  
+bShowCAO_GiftMenu = false  
+bShowCAO_InventoryMenu = false  
+bShowCAO_JournalMenu = false  
+bShowCAO_LevelUpMenu = false  
+bShowCAO_LockpickingMenu = false  
+bShowCAO_MagicMenu = false  
+bShowCAO_MapMenu = false  
+bShowCAO_MessageBoxMenu = false  
+bShowCAO_ModManagerMenu = false  
+bShowCAO_SleepWaitMenu = false  
+bShowCAO_StatsMenu = false  
+bShowCAO_TrainingMenu = false  
+bShowCAO_TutorialMenu = false  
+bShowCAO_TweenMenu = false  
+bShowCAO_CustomMenu = false  
+
+bDisableHUDModifications = true  
+
+fAutoCloseDistance = 150.000000  
