@@ -27,3 +27,4 @@ fCrosshair=1.2
 bLockCrosshair=0  
 fCrosshairPosX=625  
 fCrosshairPosY=  
+fCompass=0  
