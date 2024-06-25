@@ -1,1 +1,2 @@
-# HighPoly Head
+# HighPoly Head 
+![](https://cdn.discordapp.com/attachments/1214537652695597057/1255269395480182915/Capture.PNG?ex=667c8439&is=667b32b9&hm=3688180759fc25c7b2b904a2e9f80e177c96e88dc0011ccbdb59c7a2e9d14cd3&)
