@@ -5,10 +5,6 @@
 for skyrim 1.6.640 : v 4.2.9a  
 for Skyrim 1.6.1130+ : v 4.3.0a
 
-##   Adress Library 
-
-Install the « All in one – 32[...]44 » archived with your mod manager(Mo2). Open the mod folden with your explorer. Go to SKSE>Plugins. Delete all the binaries except the one corrensponding to your version(1.5.97 for latest SE Build). 
-
 ## Powerofthree’s Tweaks
 
 Install as a regular Mod. Then You can configure options in Powerofthree’s Tweaks’s Folder. Navigate through SKSE>Plugins and look for « po3_Tweaks.ini » file. If you can’t see this file, you must launch the game and it will be generated automatically. The generated file will appear in MO2 overwrite’s folder. Move its content to  Powerofthree’s Tweaks’s Folder. Then, modify the following text lines :  
