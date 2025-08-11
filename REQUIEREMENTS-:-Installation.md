@@ -1,9 +1,3 @@
-# List of requierements
-![](https://cdn.discordapp.com/attachments/1214537652695597057/1215073779525484584/Capturer.PNG?ex=65fb6ca4&is=65e8f7a4&hm=fbb16e69f426e9c8e80eb6e37caf9b2f62c33380d629adabac8955ccdfaf89f9&)
-
-## Unofficial Skyrim Special Edition Patch USSEP
-for skyrim 1.6.640 : v 4.2.9a  
-for Skyrim 1.6.1130+ : v 4.3.0a
 
 ## Powerofthree’s Tweaks
 
