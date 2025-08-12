@@ -1,13 +1,4 @@
 
-## Powerofthree’s Tweaks
-
-Install as a regular Mod. Then You can configure options in Powerofthree’s Tweaks’s Folder. Navigate through SKSE>Plugins and look for « po3_Tweaks.ini » file. If you can’t see this file, you must launch the game and it will be generated automatically. The generated file will appear in MO2 overwrite’s folder. Move its content to  Powerofthree’s Tweaks’s Folder. Then, modify the following text lines :  
-
-Dynamic Snow Material = true  
-Disable Water Ripples On Hover = true  
-No Attack Messages = 3  
-Grabbing Is Stealing = true  
-
 ## SSE Engine Fixes 
 -Part 1 : Regular mod  
 -Part 2 : copy content into Skyrim SE folder
