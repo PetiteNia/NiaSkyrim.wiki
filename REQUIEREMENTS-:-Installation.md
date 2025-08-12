@@ -1,23 +1,3 @@
-
-## SSE Engine Fixes 
--Part 1 : Regular mod  
--Part 2 : copy content into Skyrim SE folder
-
-EngineFixes.toml :   
-DisableChargenPrecache = false    (If you have installed racemenu)  
-RegularQuicksaves = true  
-MemoryManager = true     ( or true : reduce screen loading time but decrease fps)  
-SaveGameMaxSize = true  
-SleepWaitTime = true   
-
-## SSE Fixes 
-
-FPSFixPlugin.ini :  
-
-ReplaceMutex=1  
-ReplaceFormMap=0  
-FixSlowTerrain=0  
-
 ## Skyrim Priority SE AE
 
 Calculate your CPU affinity using the following website : https://bitsum.com/tools/cpu-affinity-calculator/  
